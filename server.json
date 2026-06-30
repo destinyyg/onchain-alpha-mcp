@@ -1,0 +1,38 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "link.onchainalphamcp.mcp/onchain-alpha-lab",
+  "title": "Onchain Alpha Lab",
+  "description": "Paid MCP tools for onchain alpha research, X content analysis, and KOL distillation.",
+  "version": "1.0.0",
+  "websiteUrl": "https://mcp.onchainalphamcp.link",
+  "icons": [
+    {
+      "src": "https://static.okx.com/cdn/web3/wallet/marketplace/headimages/agent/avatar/78bebb6f-afa2-4143-b35c-b9eb6a4082ba.png",
+      "mimeType": "image/png"
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/destinyyg/onchain-alpha-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.onchainalphamcp.link/mcp"
+    }
+  ],
+  "_meta": {
+    "link.onchainalphamcp/pricing": {
+      "network": "eip155:196",
+      "payment": "x402 through OKX Payment SDK",
+      "asset": "USD0 on X Layer",
+      "tools": {
+        "analyze_onchain_alpha": "$0.06",
+        "generate_new_pool_report": "$14.90",
+        "analyze_x_content": "$2.90",
+        "distill_kol_history": "$9.90"
+      }
+    }
+  }
+}
+

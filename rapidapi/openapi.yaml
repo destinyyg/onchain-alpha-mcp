@@ -1,0 +1,50 @@
+openapi: 3.0.3
+info:
+  title: Onchain Alpha Lab MCP
+  version: 1.0.0
+  description: |
+    RapidAPI draft facade for Onchain Alpha Lab. The live MCP endpoint uses
+    JSON-RPC over Streamable HTTP and x402 payment. For a RapidAPI launch,
+    create REST proxy routes that forward to the same MCP tools after RapidAPI
+    authenticates and bills the request.
+servers:
+  - url: https://mcp.onchainalphamcp.link
+paths:
+  /mcp:
+    post:
+      summary: MCP JSON-RPC endpoint
+      description: |
+        Public MCP endpoint. `tools/list` is public. Paid `tools/call` requests
+        require a valid x402 payment header unless a separate RapidAPI proxy
+        route is deployed.
+      operationId: callMcp
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              additionalProperties: true
+            examples:
+              toolsList:
+                value:
+                  jsonrpc: "2.0"
+                  id: 1
+                  method: tools/list
+                  params: {}
+      responses:
+        "200":
+          description: MCP response
+          content:
+            application/json:
+              schema:
+                type: object
+                additionalProperties: true
+        "402":
+          description: x402 payment required
+          content:
+            application/json:
+              schema:
+                type: object
+                additionalProperties: true
+

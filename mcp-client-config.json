@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "onchain-alpha-lab": {
+      "type": "streamable-http",
+      "url": "https://mcp.onchainalphamcp.link/mcp"
+    }
+  }
+}
+

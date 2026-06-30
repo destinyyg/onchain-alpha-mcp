@@ -1,0 +1,10 @@
+{
+  "actorSpecification": 1,
+  "name": "onchain-alpha-kol-distiller",
+  "title": "Onchain Alpha KOL Distiller",
+  "description": "Distill historical Twitter/X posts for a specified KOL and research direction through the Onchain Alpha Lab MCP endpoint.",
+  "version": "0.1",
+  "input": "./input_schema.json",
+  "dockerfile": "./Dockerfile"
+}
+

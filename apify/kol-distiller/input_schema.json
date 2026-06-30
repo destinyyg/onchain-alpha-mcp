@@ -1,0 +1,38 @@
+{
+  "title": "KOL Distillation Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "username": {
+      "title": "Twitter/X username",
+      "type": "string",
+      "description": "Username without or with @.",
+      "editor": "textfield"
+    },
+    "direction": {
+      "title": "Distillation direction",
+      "type": "string",
+      "description": "Research direction, such as DeFi calls, meme narratives, early project discovery, or risk signals.",
+      "editor": "textarea"
+    },
+    "maxTweets": {
+      "title": "Max tweets",
+      "type": "integer",
+      "default": 500,
+      "minimum": 20,
+      "maximum": 500
+    },
+    "paymentSignatureHeader": {
+      "title": "x402 payment-signature header",
+      "type": "string",
+      "description": "Optional. Required when calling the paid public MCP endpoint directly.",
+      "editor": "textarea",
+      "isSecret": true
+    }
+  },
+  "required": [
+    "username",
+    "direction"
+  ]
+}
+
