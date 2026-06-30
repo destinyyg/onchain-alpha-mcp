@@ -12,7 +12,22 @@ Canonical MCP endpoint:
 https://mcp.onchainalphamcp.link/mcp
 ```
 
-## Ready For Direct Submission
+## Submission Status
+
+| Platform | Status | Notes |
+| --- | --- | --- |
+| Official MCP Registry | Published | `link.onchainalphamcp.mcp/onchain-alpha-lab` version `1.0.0` is active |
+| MCP.Directory | Submitted for review | API returned `Server submitted for review!`; directory states review is usually within 24 hours |
+| Glama | Prepared, waiting for indexing or login claim | Glama describes itself as a superset of the official MCP Registry; `glama.json` is included for maintainer metadata |
+| MCP.so | Prepared, manual submit required | Submit page is behind a Cloudflare browser challenge from this server |
+| Agentic.Market / x402scan | Endpoint prepared | x402 endpoint is live; marketplace discovery depends on x402 indexing/live payments |
+| Apify Store | Draft package prepared | `apify/kol-distiller` is a deployable draft; needs Apify account/token |
+| RapidAPI | Draft OpenAPI prepared | Needs RapidAPI provider account and REST/proxy billing decision |
+| Agent.ai | Copy prepared | Requires Agent.ai account |
+| Fetch.ai Agentverse | Copy prepared | Requires Agentverse account |
+| Microsoft Marketplace | Copy prepared | Requires Partner Center publisher account |
+
+## Ready For Direct Submission Assets
 
 | Platform | Submission route | Prepared asset |
 | --- | --- | --- |
@@ -85,4 +100,3 @@ Description: Onchain Alpha Lab provides a paid remote MCP endpoint for teams
 that need onchain token screening, new-pool reviews, Twitter/X content analysis,
 and KOL historical tweet distillation. The service is intended for research
 and workflow automation use cases, not investment advice.
-
